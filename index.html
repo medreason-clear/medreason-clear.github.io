@@ -56,6 +56,9 @@
     table.res td:nth-child(-n+3), table.res th:nth-child(-n+3) { text-align: left; }
     .rq-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
     .conds-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; max-width: 1000px; margin: 0 auto; }
+    .poster-card { max-width: 760px; margin: 0 auto; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: .8rem; box-shadow: 0 14px 34px rgba(20,48,77,.10); }
+    .poster-card img { width: 100%; display: block; border-radius: 8px; cursor: zoom-in; }
+    .poster-bar { display: flex; align-items: center; justify-content: space-between; gap: .8rem; flex-wrap: wrap; margin: .7rem .2rem .1rem; font-size: .86rem; color: var(--muted); }
   </style>
   <script defer src="static/js/fontawesome.all.min.js"></script>
 </head>
@@ -66,6 +69,7 @@
     <a class="brand" href="#top">CLEAR</a>
     <div class="links">
       <a href="#neurips">NeurIPS</a>
+      <a href="#poster">Poster</a>
       <a href="#tldr">TL;DR</a>
       <a href="#abstract">Abstract</a>
       <a href="#setup">Setup</a>
@@ -111,6 +115,7 @@
         <span class="link-block"><a href="https://neurips.cc/virtual/2026/loc/atlanta/workshop/137565" target="_blank" rel="noopener" class="button is-normal is-rounded is-nips"><span class="icon"><i class="fas fa-award"></i></span><span>NeurIPS Page</span></a></span>
         <span class="link-block"><a href="https://med-reasoner.github.io/neurips2026/" target="_blank" rel="noopener" class="button is-normal is-rounded is-dark"><span class="icon"><i class="fas fa-globe"></i></span><span>Workshop</span></a></span>
         <span class="link-block"><a href="https://github.com/koushikchandra/clear_vlm" target="_blank" rel="noopener" class="button is-normal is-rounded is-dark"><span class="icon"><i class="fab fa-github"></i></span><span>Code</span></a></span>
+        <span class="link-block"><a href="#poster" class="button is-normal is-rounded is-dark"><span class="icon"><i class="fas fa-image"></i></span><span>Poster</span></a></span>
         <span class="link-block"><a href="#results" class="button is-normal is-rounded is-dark"><span class="icon"><i class="fas fa-table"></i></span><span>Results</span></a></span>
         <span class="link-block"><a href="#BibTeX" class="button is-normal is-rounded is-dark"><span class="icon"><i class="fas fa-quote-right"></i></span><span>BibTeX</span></a></span>
       </div>
@@ -158,8 +163,23 @@
           <a class="p" href="https://neurips.cc/virtual/2026/loc/atlanta/workshop/137565" target="_blank" rel="noopener"><i class="fas fa-award"></i> Workshop on neurips.cc</a>
           <a class="s" href="https://med-reasoner.github.io/neurips2026/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Med-Reasoner website</a>
           <a class="s" href="static/paper/paper.pdf" target="_blank"><i class="fas fa-file-pdf"></i> Camera-ready PDF</a>
+          <a class="s" href="#poster"><i class="fas fa-image"></i> Our poster</a>
           <a class="s" href="https://github.com/koushikchandra/clear_vlm" target="_blank" rel="noopener"><i class="fab fa-github"></i> Evaluation harness</a>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Poster -->
+<section class="section" id="poster" style="padding-top:1rem">
+  <div class="container reveal">
+    <div class="sec-head"><span class="sec-kicker">Med-Reasoner @ NeurIPS 2026</span><h2 class="title is-3">Poster</h2></div>
+    <div class="poster-card">
+      <img class="zoomable" src="static/poster/poster.jpg" alt="CLEAR poster for the Med-Reasoner workshop at NeurIPS 2026: setup with intact, blank and mismatched images, reliability curves, mismatched-image and stated-confidence results, and blur and noise curves" loading="lazy">
+      <div class="poster-bar">
+        <span><i class="fas fa-search-plus"></i> Click the poster to zoom; scroll or pinch to read any panel.</span>
+        <a class="pf-btn" href="static/poster/CLEAR_NeurIPS2026_poster.pdf" target="_blank"><i class="fas fa-download"></i> Poster PDF (61 &times; 85 cm)</a>
       </div>
     </div>
   </div>
