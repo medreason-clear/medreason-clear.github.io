@@ -61,6 +61,11 @@
     .poster-bar { display: flex; align-items: center; justify-content: space-between; gap: .8rem; flex-wrap: wrap; margin: .7rem .2rem .1rem; font-size: .86rem; color: var(--muted); }
   </style>
   <script defer src="static/js/fontawesome.all.min.js"></script>
+<style>
+.clear-video{max-width:1100px;margin:0 auto;border-radius:14px;overflow:hidden;background:#0a0d14;box-shadow:0 14px 40px rgba(0,0,0,.25)}
+.clear-video video{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.clear-video-cap{max-width:1100px;margin:.8rem auto 0;text-align:center;font-size:.93rem;color:var(--muted,#666)}
+</style>
 </head>
 <body>
 
@@ -168,6 +173,17 @@
         </div>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- Video -->
+<section class="section" id="video" style="padding-top:1rem">
+  <div class="container reveal">
+    <div class="sec-head"><span class="sec-kicker">Qualitative example</span><h2 class="title is-3">What the models answer when the image changes</h2></div>
+    <div class="clear-video">
+      <video src="static/videos/clear_qualitative_1080p.mp4" poster="static/videos/clear_qualitative_poster.jpg" autoplay muted loop playsinline controls preload="auto" aria-label="CLEAR qualitative example: three VLMs answer one VQA-RAD and one PathVQA question on the real image, under noise and blur, on a blank image and on a mismatched image, with each answer's confidence shown as a ring"></video>
+    </div>
+    <p class="clear-video-cap">Three VLMs answer one question per dataset on the real image, under noise and blur, on a blank image and on a mismatched image; each ring shows the model's confidence. <a href="static/videos/clear_qualitative_fullscreen_4k.mp4" target="_blank" rel="noopener"><i class="fas fa-download"></i> 4K version</a></p>
   </div>
 </section>
 
